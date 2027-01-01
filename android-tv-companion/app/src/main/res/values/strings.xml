@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Remote Android TV</string>
+    <string name="accessibility_service_label">Remote Android TV remote control</string>
+    <string name="accessibility_service_summary">Lets phones you have paired move focus, press OK, go Back, Home or Recents, type into text fields and lock the screen on this TV.</string>
+    <string name="accessibility_service_description">The Remote Android TV companion uses Accessibility to act on remote-control commands sent by phones you paired with a temporary 6-digit code. Android does not allow third-party apps to inject D-pad key events into other apps, so focus movement, activation and text entry are performed through Accessibility instead. The service does not read or store what is on your screen, and the companion sends nothing to the internet.</string>
+</resources>

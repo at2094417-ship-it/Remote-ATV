@@ -1,0 +1,59 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+
+# ── Next.js build output ──────────────────────────────────────
+.next/
+out/
+
+# ── Connector runtime data (secrets — NEVER commit) ──────────
+# master.key  : AES-256 key that encrypts all pairing tokens
+# devices.json: encrypted pairing credentials
+# access-code.txt: connector access code
+# client.json : connector identity UUID
+data/
+
+# ── Environment secrets ───────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Keep .env.example — it has placeholder names only, no real values
+
+# ── TLS certificates (self-signed, generated at runtime) ──────
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS noise ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor ────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# ── TypeScript incremental build ──────────────────────────────
+tsconfig.tsbuildinfo
+
+# ── Test artefacts ────────────────────────────────────────────
+test-results/
+coverage/
+
+# ── Android build output ──────────────────────────────────────
+android-tv-companion/.gradle/
+android-tv-companion/build/
+android-tv-companion/local.properties
+android-tv-companion/app/build/

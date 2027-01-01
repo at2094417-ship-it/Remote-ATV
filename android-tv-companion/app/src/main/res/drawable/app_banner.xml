@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320x180 TV banner shown by the Android TV Leanback launcher. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#101114"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#191B20"
+        android:pathData="M28,22h264a14,14 0 0 1 14,14v108a14,14 0 0 1 -14,14h-264a14,14 0 0 1 -14,-14v-108a14,14 0 0 1 14,-14z" />
+    <!-- TV body -->
+    <path
+        android:fillColor="#4C8DFF"
+        android:pathData="M126,42h68a10,10 0 0 1 10,10v42a10,10 0 0 1 -10,10h-68a10,10 0 0 1 -10,-10v-42a10,10 0 0 1 10,-10z" />
+    <!-- Screen -->
+    <path
+        android:fillColor="#101114"
+        android:pathData="M129,49h62a5,5 0 0 1 5,5v37a5,5 0 0 1 -5,5h-62a5,5 0 0 1 -5,-5v-37a5,5 0 0 1 5,-5z" />
+    <!-- D-pad ring -->
+    <path
+        android:fillColor="#4C8DFF"
+        android:pathData="M146,58h8a14,14 0 1 1 0,28h-8a14,14 0 1 1 0,-28z" />
+    <path
+        android:fillColor="#101114"
+        android:pathData="M147,61h6a11,11 0 1 1 0,22h-6a11,11 0 1 1 0,-22z" />
+    <path
+        android:fillColor="#4C8DFF"
+        android:pathData="M148,64h4v6h6v4h-6v6h-4v-6h-6v-4h6z" />
+    <!-- Stand -->
+    <path
+        android:fillColor="#4C8DFF"
+        android:pathData="M150,106h20v4h-20z" />
+    <path
+        android:fillColor="#4C8DFF"
+        android:pathData="M140,110h40a3,3 0 0 1 0,6h-40a3,3 0 0 1 0,-6z" />
+    <!-- Brand bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M102,134h84a4,4 0 0 1 0,8h-84a4,4 0 0 1 0,-8z" />
+    <path
+        android:fillColor="#4C8DFF"
+        android:pathData="M130,146h28a3,3 0 0 1 0,6h-28a3,3 0 0 1 0,-6z" />
+</vector>
